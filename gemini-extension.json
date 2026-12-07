@@ -1,0 +1,10 @@
+{
+  "name": "stormeval",
+  "version": "0.1.0",
+  "description": "StormEval MCP server: check whether AI coding models got worse under the same name, read each model's daily results on stormeval.com, and fetch, score and submit runs on the open code review benchmark.",
+  "mcpServers": {
+    "stormeval": {
+      "httpUrl": "https://stormeval.com/mcp"
+    }
+  }
+}

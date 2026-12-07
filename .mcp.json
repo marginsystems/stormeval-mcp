@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stormeval": {
+      "type": "http",
+      "url": "https://stormeval.com/mcp"
+    }
+  }
+}

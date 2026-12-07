@@ -1,0 +1,16 @@
+{
+  "$schema": "https://cursor.com/schemas/cursor-plugin/plugin.json",
+  "name": "stormeval",
+  "displayName": "StormEval",
+  "description": "StormEval MCP server: check whether AI coding models got worse under the same name, read each model's daily results on stormeval.com, and fetch, score and submit runs on the open code review benchmark.",
+  "version": "0.1.0",
+  "publisher": "marginsystems",
+  "author": {
+    "name": "Margin Systems",
+    "email": "contact@mergestorm.ai",
+    "url": "https://stormeval.com"
+  },
+  "homepage": "https://stormeval.com",
+  "repository": "https://github.com/marginsystems/stormeval-mcp",
+  "license": "MIT"
+}

@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.marginsystems/stormeval",
+  "title": "StormEval",
+  "description": "Check whether AI coding models got worse, read daily model results, run the code review benchmark.",
+  "websiteUrl": "https://stormeval.com",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/marginsystems/stormeval-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://stormeval.com/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "stormeval-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "STORMEVAL_API_KEY",
+          "description": "Optional Mergestorm API key, needed only to submit a benchmark run with stormeval_submit_run",
+          "isRequired": false,
+          "isSecret": true
+        },
+        {
+          "name": "STORMEVAL_URL",
+          "description": "Optional custom StormEval MCP endpoint URL (defaults to https://stormeval.com/mcp)",
+          "isRequired": false,
+          "isSecret": false
+        }
+      ]
+    }
+  ]
+}

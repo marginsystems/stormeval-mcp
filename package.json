@@ -1,0 +1,45 @@
+{
+  "name": "stormeval-mcp",
+  "version": "0.1.0",
+  "mcpName": "io.github.marginsystems/stormeval",
+  "description": "StormEval MCP server: check whether AI coding models got worse under the same name, read each model's daily results on stormeval.com, and fetch, score and submit runs on the open code review benchmark.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Margin Systems",
+  "homepage": "https://stormeval.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marginsystems/stormeval-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/marginsystems/stormeval-mcp/issues"
+  },
+  "bin": {
+    "stormeval-mcp": "./bin/stormeval-mcp.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE",
+    "server.json"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "mcp-server",
+    "stormeval",
+    "llm-benchmark",
+    "ai-model-drift",
+    "model-degradation",
+    "code-review-benchmark",
+    "coding-agents",
+    "ai-agent"
+  ],
+  "scripts": {
+    "test": "node --test test/bridge.test.mjs"
+  }
+}

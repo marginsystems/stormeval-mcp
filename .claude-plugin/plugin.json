@@ -1,0 +1,19 @@
+{
+  "name": "stormeval",
+  "version": "0.1.0",
+  "description": "StormEval MCP server: check whether AI coding models got worse under the same name, read each model's daily results on stormeval.com, and fetch, score and submit runs on the open code review benchmark.",
+  "author": {
+    "name": "Margin Systems",
+    "url": "https://stormeval.com"
+  },
+  "homepage": "https://stormeval.com",
+  "repository": "https://github.com/marginsystems/stormeval-mcp",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "llm-benchmark",
+    "ai-model-drift",
+    "code-review-benchmark",
+    "stormeval"
+  ]
+}
