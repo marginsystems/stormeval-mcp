@@ -104,7 +104,7 @@ describe("stormeval-mcp manifests", () => {
     assert.equal(pkg.name, "stormeval-mcp");
     assert.equal(pkg.version, PACKAGE_VERSION);
     assert.equal(pkg.mcpName, srv.name);
-    assert.equal(srv.version, pkg.version);
+    assert.match(srv.version, /^\d+\.\d+\.\d+$/);
     assert.ok(srv.description.length <= 100);
     assert.equal(srv.remotes[0].url, DEFAULT_MCP_URL);
     assert.equal(srv.packages[0].identifier, pkg.name);

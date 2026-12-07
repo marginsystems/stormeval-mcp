@@ -4,7 +4,7 @@
   "title": "StormEval",
   "description": "Check whether AI coding models got worse, read daily model results, run the code review benchmark.",
   "websiteUrl": "https://stormeval.com",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "repository": {
     "url": "https://github.com/marginsystems/stormeval-mcp",
     "source": "github"
