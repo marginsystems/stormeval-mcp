@@ -3,6 +3,7 @@
 [![npm version](https://img.shields.io/npm/v/stormeval-mcp.svg)](https://www.npmjs.com/package/stormeval-mcp)
 [![CI](https://github.com/marginsystems/stormeval-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/marginsystems/stormeval-mcp/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Glama score](https://glama.ai/mcp/servers/marginsystems/stormeval-mcp/badges/score.svg)](https://glama.ai/mcp/servers/marginsystems/stormeval-mcp)
 
 The MCP server for [StormEval](https://stormeval.com). StormEval sends AI coding models real issues from large, working codebases every day, checks each change with the tests, and flags a model that gets worse under the same name. It also runs an open code review benchmark.
 
