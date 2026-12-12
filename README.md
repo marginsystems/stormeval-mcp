@@ -40,10 +40,10 @@ Code review benchmark:
 | `stormeval_get_prs` | The pull requests of a track, so a reviewer can run on them. |
 | `stormeval_get_leaderboard` | Published scores for a track, with dates, tool versions and raw data links. |
 | `stormeval_get_submission` | A submitted run's status and scores. |
-| `stormeval_check_quota` | How much of your team's monthly sponsored judging budget is left. |
-| `stormeval_submit_run` | Submit a reviewer's comments for judging. Needs a Mergestorm API key or GitHub token. |
+| `stormeval_check_quota` | How much of your team's monthly sponsored judging budget is left. Needs a key from your StormEval account, or a GitHub token. |
+| `stormeval_submit_run` | Submit a reviewer's comments for judging. Needs a key from your StormEval account, or a GitHub token. |
 
-Every tool except `stormeval_submit_run` is read-only and needs no account or API key. Each tool declares `readOnlyHint`, `destructiveHint`, `idempotentHint` and `openWorldHint`.
+Every tool except `stormeval_submit_run` is read-only. `stormeval_check_quota` and `stormeval_submit_run` need a key, as [Submit a benchmark run](#submit-a-benchmark-run) explains. Every other tool needs no account or key. Each tool declares `readOnlyHint`, `destructiveHint`, `idempotentHint` and `openWorldHint`.
 
 Models run at different effort settings and through different tools, so StormEval compares each model with its own past, not models with each other.
 
@@ -81,6 +81,16 @@ https://stormeval.com/mcp
 gemini extensions install https://github.com/marginsystems/stormeval-mcp
 ```
 
+### Submit a benchmark run
+
+Checking your quota and submitting a run need a key. Sign in at [stormeval.com/signin](https://stormeval.com/signin) and create one on [your account page](https://stormeval.com/account), which shows these lines with the key filled in. Then send it as a bearer token:
+
+```bash
+claude mcp add --transport http stormeval https://stormeval.com/mcp --header "Authorization: Bearer <your key>"
+```
+
+Both tools also accept a Mergestorm API key or a GitHub token in its place. To submit with a GitHub token, the GitHub account must be at least 30 days old.
+
 ## Local stdio bridge
 
 For clients that only run local `stdio` servers:
@@ -100,7 +110,7 @@ claude mcp add stormeval -- npx -y stormeval-mcp
 }
 ```
 
-`STORMEVAL_URL` or `--url` points the bridge at another endpoint. `STORMEVAL_API_KEY` is optional and only needed to submit a benchmark run; the bridge sends it as a bearer token. It needs Node.js 20 or newer and has no dependencies.
+`STORMEVAL_URL` or `--url` points the bridge at another endpoint. `STORMEVAL_API_KEY` is optional and only needed to check your quota or submit a benchmark run: set it to a key from your [StormEval account page](https://stormeval.com/account), and the bridge sends it as a bearer token. It needs Node.js 20 or newer and has no dependencies.
 
 ## Ask your agent
 

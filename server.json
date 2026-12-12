@@ -26,7 +26,7 @@
       "environmentVariables": [
         {
           "name": "STORMEVAL_API_KEY",
-          "description": "Optional Mergestorm API key, needed only to submit a benchmark run with stormeval_submit_run",
+          "description": "Optional key from your StormEval account page, needed only for stormeval_check_quota and stormeval_submit_run",
           "isRequired": false,
           "isSecret": true
         },

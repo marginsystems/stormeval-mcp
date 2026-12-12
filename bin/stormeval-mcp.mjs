@@ -9,10 +9,10 @@ Usage:
 
 Environment:
   STORMEVAL_URL      Override the MCP endpoint URL (default: ${DEFAULT_MCP_URL})
-  STORMEVAL_API_KEY  Optional Mergestorm API key, sent only so stormeval_submit_run can submit a run
+  STORMEVAL_API_KEY  Optional key from https://stormeval.com/account, for stormeval_check_quota and stormeval_submit_run
 
 Clients that support remote Streamable HTTP servers can connect to ${DEFAULT_MCP_URL} directly.
-Every read tool works without an account or API key.
+Every other tool works without an account or API key.
 `;
 
 try {

@@ -1,6 +1,6 @@
 # Installing StormEval MCP
 
-This file guides AI coding agents (Cline, Claude Code, Cursor, Windsurf, Codex) through setting up the StormEval MCP server. It needs no account, API key or OAuth for its read tools.
+This file guides AI coding agents (Cline, Claude Code, Cursor, Windsurf, Codex) through setting up the StormEval MCP server. It needs no account, API key or OAuth, except for `stormeval_check_quota` and `stormeval_submit_run`.
 
 ## Option 1: remote Streamable HTTP (recommended)
 
@@ -33,7 +33,7 @@ Needs Node.js 20 or newer.
 }
 ```
 
-Set `STORMEVAL_API_KEY` in `env` only if you want to submit runs to the code review benchmark.
+Set `STORMEVAL_API_KEY` in `env` only if you want to check your judging quota or submit runs to the code review benchmark. Create the key at https://stormeval.com/account.
 
 ## Verification
 
